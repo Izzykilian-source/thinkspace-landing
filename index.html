@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thinkspace Inc. - Authentic Travel</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <a href="#" class="logo">Thinkspace Inc.</a>
+            
+            <div class="nav-links">
+                <a href="#about" data-lang="nav_about">Tentang Kami</a>
+                <a href="#values" data-lang="nav_values">Nilai Brand</a>
+                <a href="#contact" class="btn-nav" data-lang="nav_contact">Hubungi Kami</a>
+                
+                <button id="lang-switch" class="lang-btn">EN</button>
+            </div>
+
+            <div class="menu-toggle"><span>☰</span></div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-bg" style="background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?ixlib=rb-1.2.1&auto=format&fit=crop&w=2021&q=80');"></div>
+        <div class="hero-overlay"></div>
+        
+        <div class="container hero-content">
+            <h1 class="fade-in" data-lang="hero_title">Destinasi Autentik.<br>Kepercayaan Tanpa Batas.</h1>
+            <p class="fade-in delay-1" data-lang="hero_desc">Nikmati kemudahan liburan dengan harga terjangkau. Akses langsung ke tim lokal kami di setiap lokasi untuk pengalaman yang aman dan eksklusif.</p>
+            
+            <div class="newsletter-clean fade-in delay-2">
+                <form action="#">
+                    <input type="email" id="hero-email" placeholder="Masukkan email untuk bergabung..." required>
+                    <button type="submit" data-lang="hero_btn">Subscribe Newsletter &rarr;</button>
+                </form>
+            </div>
+        </div>
+    </header>
+
+    <section class="minimal-text" id="about">
+        <div class="container">
+            <div class="text-grid">
+                <div class="label-col">
+                    <span class="label" data-lang="about_label">Siapa Kami</span>
+                </div>
+                <div class="content-col">
+                    <h3 data-lang="about_head">Thinkspace Inc. menawarkan destinasi autentik dengan harga yang masuk akal.</h3>
+                    <p data-lang="about_body">Keunggulan utama kami terletak pada <strong>tim internal yang berada di setiap lokasi</strong>. Hal ini memungkinkan kami menyediakan penawaran hotel eksklusif dan memastikan kualitas liburan Anda terjaga secara langsung, tanpa perantara.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="values" id="values">
+        <div class="container">
+            <div class="grid-4">
+                <div class="value-item">
+                    <div class="icon-line"></div>
+                    <h4 data-lang="val_1_title">Akses & Transparansi</h4>
+                    <p data-lang="val_1_desc">Hubungan langsung tanpa biaya tersembunyi. Apa yang Anda lihat adalah apa yang Anda bayar.</p>
+                </div>
+                <div class="value-item">
+                    <div class="icon-line"></div>
+                    <h4 data-lang="val_2_title">Jaringan Lokal</h4>
+                    <p data-lang="val_2_desc">Kekuatan tim internal kami di lokasi menjamin keamanan dan keaslian pengalaman Anda.</p>
+                </div>
+                <div class="value-item">
+                    <div class="icon-line"></div>
+                    <h4 data-lang="val_3_title">Harga Terjangkau</h4>
+                    <p data-lang="val_3_desc">Menyediakan destinasi autentik dan hotel eksklusif ramah di kantong wisatawan.</p>
+                </div>
+                <div class="value-item">
+                    <div class="icon-line"></div>
+                    <h4 data-lang="val_4_title">Ramah & Dekat</h4>
+                    <p data-lang="val_4_desc">Pendekatan profesional namun tetap hangat. Kami selalu mudah untuk dihubungi kapan saja.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-left">
+                    <span class="label" data-lang="contact_label">Hubungi Kami</span>
+                    <h2 data-lang="contact_head">Kami Siap Membantu.</h2>
+                    <p data-lang="contact_desc">Punya pertanyaan tentang destinasi atau ingin request khusus? Tim kami fast response.</p>
+                    
+                    <div class="contact-details">
+                        <a href="mailto:hello@thinkspace.inc" class="big-link">hello@thinkspace.inc</a>
+                        <div class="secondary-links">
+                            <a href="#" data-lang="contact_wa">WhatsApp Tim Lokal ↗</a>
+                            <a href="#" data-lang="contact_form">Formulir Kontak ↗</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-newsletter">
+        <div class="container">
+            <div class="cta-box">
+                <div class="cta-text">
+                    <h3 data-lang="cta_head">Jangan Lewatkan Penawaran Eksklusif.</h3>
+                    <p data-lang="cta_desc">Berlangganan newsletter kami untuk mendapatkan promo terbatas, info destinasi tersembunyi, dan diskon khusus member.</p>
+                </div>
+                <div class="cta-form-wrapper">
+                    <form action="#" class="footer-form">
+                        <input type="email" id="footer-email" placeholder="Email Anda" required>
+                        <button type="submit" data-lang="cta_btn">Berlangganan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-flex">
+            <div class="copyright">&copy; 2026 Thinkspace Inc.</div>
+            <div class="footer-menu">
+                <a href="#contact" data-lang="foot_contact">Contact</a>
+                <a href="#" data-lang="foot_shop">Shop</a>
+                <a href="#" data-lang="foot_privacy">Privacy Policy</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 1. Navbar Scroll Effect
+        const nav = document.querySelector('.navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+
+        // 2. Language Switcher Logic
+        const translations = {
+            id: {
+                nav_about: "Tentang Kami",
+                nav_values: "Nilai Brand",
+                nav_contact: "Hubungi Kami",
+                hero_title: "Destinasi Autentik.<br>Kepercayaan Tanpa Batas.",
+                hero_desc: "Nikmati kemudahan liburan dengan harga terjangkau. Akses langsung ke tim lokal kami di setiap lokasi untuk pengalaman yang aman dan eksklusif.",
+                hero_btn: "Subscribe Newsletter &rarr;",
+                hero_ph: "Masukkan email untuk bergabung...",
+                about_label: "Siapa Kami",
+                about_head: "Thinkspace Inc. menawarkan destinasi autentik dengan harga yang masuk akal.",
+                about_body: "Keunggulan utama kami terletak pada <strong>tim internal yang berada di setiap lokasi</strong>. Hal ini memungkinkan kami menyediakan penawaran hotel eksklusif dan memastikan kualitas liburan Anda terjaga secara langsung, tanpa perantara.",
+                val_1_title: "Akses & Transparansi",
+                val_1_desc: "Hubungan langsung tanpa biaya tersembunyi. Apa yang Anda lihat adalah apa yang Anda bayar.",
+                val_2_title: "Jaringan Lokal",
+                val_2_desc: "Kekuatan tim internal kami di lokasi menjamin keamanan dan keaslian pengalaman Anda.",
+                val_3_title: "Harga Terjangkau",
+                val_3_desc: "Menyediakan destinasi autentik dan hotel eksklusif ramah di kantong wisatawan.",
+                val_4_title: "Ramah & Dekat",
+                val_4_desc: "Pendekatan profesional namun tetap hangat. Kami selalu mudah untuk dihubungi kapan saja.",
+                contact_label: "Hubungi Kami",
+                contact_head: "Kami Siap Membantu.",
+                contact_desc: "Punya pertanyaan tentang destinasi atau ingin request khusus? Tim kami fast response.",
+                contact_wa: "WhatsApp Tim Lokal ↗",
+                contact_form: "Formulir Kontak ↗",
+                cta_head: "Jangan Lewatkan Penawaran Eksklusif.",
+                cta_desc: "Berlangganan newsletter kami untuk mendapatkan promo terbatas, info destinasi tersembunyi, dan diskon khusus member.",
+                cta_btn: "Berlangganan",
+                footer_ph: "Email Anda",
+                foot_contact: "Contact",
+                foot_shop: "Shop",
+                foot_privacy: "Privacy Policy"
+            },
+            en: {
+                nav_about: "About Us",
+                nav_values: "Our Values",
+                nav_contact: "Contact Us",
+                hero_title: "Authentic Destinations.<br>Boundless Trust.",
+                hero_desc: "Enjoy hassle-free holidays at affordable prices. Direct access to our local teams in every location for a secure and exclusive experience.",
+                hero_btn: "Join Waitlist &rarr;",
+                hero_ph: "Enter your email to join...",
+                about_label: "Who We Are",
+                about_head: "Thinkspace Inc. offers authentic destinations at reasonable prices.",
+                about_body: "Our main strength lies in our <strong>internal teams located at every destination</strong>. This allows us to provide exclusive hotel deals and ensure your holiday quality directly, without middlemen.",
+                val_1_title: "Access & Transparency",
+                val_1_desc: "Direct relationships with no hidden fees. What you see is exactly what you pay for.",
+                val_2_title: "Local Network",
+                val_2_desc: "The power of our on-site teams guarantees the safety and authenticity of your experience.",
+                val_3_title: "Affordable Prices",
+                val_3_desc: "Providing authentic destinations and exclusive hotels that are budget-friendly for travelers.",
+                val_4_title: "Friendly & Accessible",
+                val_4_desc: "A professional yet warm approach. We are always easy to reach whenever you need us.",
+                contact_label: "Get in Touch",
+                contact_head: "We Are Here to Help.",
+                contact_desc: "Have questions about destinations or special requests? Our team responds fast.",
+                contact_wa: "Local Team WhatsApp ↗",
+                contact_form: "Contact Form ↗",
+                cta_head: "Don't Miss Exclusive Offers.",
+                cta_desc: "Subscribe to our newsletter for limited promos, hidden gem info, and member-only discounts.",
+                cta_btn: "Subscribe",
+                footer_ph: "Your Email",
+                foot_contact: "Contact",
+                foot_shop: "Shop",
+                foot_privacy: "Privacy Policy"
+            }
+        };
+
+        let currentLang = 'id';
+        const langBtn = document.getElementById('lang-switch');
+
+        langBtn.addEventListener('click', () => {
+            // 1. Toggle Bahasa
+            currentLang = currentLang === 'id' ? 'en' : 'id';
+            
+            // 2. Ganti Text Tombol
+            langBtn.textContent = currentLang === 'id' ? 'EN' : 'ID';
+            
+            // 3. Loop semua elemen dengan atribut data-lang
+            document.querySelectorAll('[data-lang]').forEach(el => {
+                const key = el.getAttribute('data-lang');
+                if (translations[currentLang][key]) {
+                    // Gunakan innerHTML agar tag <strong> atau <br> tetap jalan
+                    el.innerHTML = translations[currentLang][key];
+                }
+            });
+
+            // 4. Khusus Placeholder Input (karena bukan text content)
+            document.getElementById('hero-email').placeholder = translations[currentLang].hero_ph;
+            document.getElementById('footer-email').placeholder = translations[currentLang].footer_ph;
+        });
+    </script>
+</body>
+</html>
